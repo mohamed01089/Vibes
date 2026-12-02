@@ -69,6 +69,7 @@ p b,p strong{color:var(--text)}
 .card:hover{background:var(--surface-2);box-shadow:var(--shadow-med)}
 .card .dot{width:40px;height:40px;border-radius:50%;background:var(--surface-2);display:grid;place-items:center;margin-bottom:12px;font-size:18px}
 .card p{font-size:14px;margin:0}
+.card a{color:var(--accent);font-weight:700;font-size:14px}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
 .stat{background:var(--surface);border-radius:8px;padding:12px 14px}
 .stat b{display:block;font:700 18px/1.2 var(--font);color:var(--text)}

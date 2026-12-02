@@ -6,10 +6,11 @@ const SITE = {
   /* Add one image per section. Use a web address (https://...) or a file next to this
      page (for example "images/overview.jpg"). Leave "" to show the red placeholder. */
   images: {
-    overview:     "",
-    origin:       "",
-    powers:       "",
-    hellsKitchen: ""
+    overview:     "https://comichub.blob.core.windows.net/high/b6a70751-5c51-4b5f-850e-1922177c378b.jpg",
+    origin:       "https://m.media-amazon.com/images/I/917oi+fcwvL._SL1500_.jpg",
+    powers:       "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/05/daredevil-infected-by-fungus-marvel.jpg?q=49&fit=crop&w=825&dpr=2",
+    hellsKitchen: "https://comicvine.gamespot.com/a/uploads/original/11/114513/2271942-jock_daredevil_reborn.jpg",
+    villains:     "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1541047496i/830041.jpg"
   },
   /* Optional alt text for each picture */
   alts: {
